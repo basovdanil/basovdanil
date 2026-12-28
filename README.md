@@ -1,33 +1,31 @@
 # Данил Басов · Аналитик данных
 
-Анализирую продажи и автоматизирую отчётность в розничной торговле и пищевом производстве. Работаю с **SQL, Python и Excel**.
+Анализирую продажи и автоматизирую отчётность в розничной торговле и пищевом производстве. Работаю с **SQL, Python и Excel**. Собираю витрины в PostgreSQL и проверяю расчёты в GitHub Actions.
 
-К каждому отчёту в портфолио прилагаю данные и скрипт проверки. Например, в отчёте по продажам скрипт сверяет сумму выручки по месяцам с общим итогом.
-
-[Портфолио](https://basovdanil.github.io/portfolio/) · [Код и данные](https://github.com/basovdanil/portfolio) · [basovdanil@yandex.ru](mailto:basovdanil@yandex.ru) · [English](#english)
+**[Открыть портфолио](https://basovdanil.github.io/portfolio/)** · [Скачать отчёт Excel](https://basovdanil.github.io/financial-dashboard/FinancialDashboard.xlsx) · [basovdanil@yandex.ru](mailto:basovdanil@yandex.ru) · [English](#english)
 
 ## Избранные проекты
 
-### [Анализ продаж в SQLite](https://github.com/basovdanil/sql-analytics)
+Пять самостоятельных кейсов на синтетических данных. Названия ведут к коду и методике, в последнем столбце можно посмотреть результат.
 
-Какие товары приносят больше всего выручки и какую долю выручки даёт каждая категория? Подготовил 10 SQL-запросов с оконными функциями и CTE. На 4 414 строках синтетических данных показал, как 12 автоматических проверок сверяют отчёты между собой.
+| Проект | Что исследовал | Результат |
+|:--|:--|:--|
+| [Retail Analytics](https://github.com/basovdanil/retail-analytics) | Как скидка 20% повлияла на валовую прибыль категории | [ABC/XYZ и продажи](https://basovdanil.github.io/retail-analytics/) |
+| [Inventory Optimization](https://github.com/basovdanil/inventory-optimization) | Как снизить запас и реже терять продажи | [Сравнение стратегий](https://basovdanil.github.io/inventory-optimization/) |
+| [Customer Segmentation](https://github.com/basovdanil/customer-segmentation) | Кто вернулся за 90 дней после RFM-сегментации | [Когорты и LTV](https://basovdanil.github.io/customer-segmentation/) |
+| [Financial Dashboard](https://github.com/basovdanil/financial-dashboard) | Почему перевыполнение плана продаж не обеспечило плановую EBITDA | [План и факт](https://basovdanil.github.io/financial-dashboard/) |
+| [Data Warehouse](https://github.com/basovdanil/data-warehouse) | Как учесть поздние исправления чеков без дублей | [Две витрины](https://github.com/basovdanil/data-warehouse/tree/main/samples) |
 
-### [Проверка оборотно-сальдовой ведомости из 1С](https://basovdanil.github.io/portfolio/case-osv/case-osv.html)
+## Как проверяю результаты
 
-Написал [скрипт на Python](https://github.com/basovdanil/osv-check), который пересчитывает обороты и остатки по счетам. В учебной ведомости на 16 счетов он выявил пять ошибок, в том числе отрицательный оборот и расхождение в итогах.
+В [Inventory Optimization](https://github.com/basovdanil/inventory-optimization) подобрал параметры на 2024 году и проверил их на 2025-м. В модели средняя стоимость запаса снизилась на **17,2%**, а дефицит сократился с 1 005 до 458 единиц. Для одной из 48 пар «магазин и товар» затраты выросли. На дашборде её можно найти по фильтру «Только рост затрат».
 
-### [Прогноз дневной выручки](https://github.com/basovdanil/forecast-baseline)
+В [Data Warehouse](https://github.com/basovdanil/data-warehouse/actions) дважды запускаю загрузку на одной базе. Проверяю, что новая версия чека меняет сумму, а повторная загрузка той же версии сохраняет результат.
 
-Сравнил пять методов на синтетическом ряду за 730 дней. Прогноз по тому же дню предыдущей недели дал среднюю абсолютную процентную ошибку (MAPE) **8,81 %** против **14,92 %** у прогноза по предыдущему дню. Недельная сезонность заложена в данные при генерации.
-
-## Другие работы
-
-- **Подготовка данных.** [Объединение и сравнение CSV](https://github.com/basovdanil/table-etl) · [Пример сверки трёх выгрузок](https://basovdanil.github.io/portfolio/case-tables/case-tables.html)
-- **Открытые данные.** [Анализ выгрузки вакансий](https://basovdanil.github.io/portfolio/case-jobs/case-jobs.html) · [Поиск телефонов и почтовых адресов в CSV](https://github.com/basovdanil/pii-scan) · [Проверка статуса вакансии](https://basovdanil.github.io/hh-vacancy-check/)
-- **Машинное обучение.** [Прогноз оттока клиентов](https://github.com/basovdanil/churn-baseline) · [Сравнение моделей на данных Titanic](https://github.com/basovdanil/titanic-baseline)
+[Другие кейсы и инструменты](https://basovdanil.github.io/portfolio/#archive) · [Проверка ведомости из 1С](https://github.com/basovdanil/osv-check) · [Обработка CSV](https://github.com/basovdanil/table-etl)
 
 ## English
 
-**Danil Basov · Data analyst** working in retail and food manufacturing. I use SQL, Python and Excel to analyze sales and automate reporting. Each [case study](https://github.com/basovdanil/portfolio) includes the data and a script to verify the results.
+**Danil Basov · Data Analyst** in retail and food manufacturing. I use SQL, Python and Excel for reporting and build tested data marts with PostgreSQL and dbt.
 
-Explore the English project guides for [sales analytics](https://github.com/basovdanil/sql-analytics/blob/main/README.en.md), [trial balance checks](https://github.com/basovdanil/osv-check/blob/main/README.en.md) and [revenue forecasting](https://github.com/basovdanil/forecast-baseline/blob/main/README.en.md).
+Explore the English guides to [Retail Analytics](https://github.com/basovdanil/retail-analytics/blob/main/README.en.md), [Inventory Optimization](https://github.com/basovdanil/inventory-optimization/blob/main/README.en.md), [Customer Segmentation](https://github.com/basovdanil/customer-segmentation/blob/main/README.en.md), [Financial Dashboard](https://github.com/basovdanil/financial-dashboard/blob/main/README.en.md), [Data Warehouse](https://github.com/basovdanil/data-warehouse/blob/main/README.en.md). All five projects use synthetic data.
